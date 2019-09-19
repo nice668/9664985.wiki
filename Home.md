@@ -1,10 +1,5 @@
 # 请及时保存本页，以免地址走丢
-## 海外永久发布地址 [https://www.aysq.me](https://www.aysq.me)
-## 海外永久视频地址 [https://www.91se.me](https://www.91se.me)
-## 国内自动跳转地址 [https://www.wnsvod.com](https://www.wnsvod.com)
 
-***
-
-国内目前可访问地址
-## 去看片综合视频 [https://www.qkp.me](https://www.qkp.me)
-## 国产在线福利视频 [https://www.gczx.me](https://www.gczx.me)
+## Hi 雅博丨最新地址 [https://www.hiyabo.com](https://www.hiyabo.com)
+## cc 雅博丨最新地址 [https://www.ccyabo.com](https://www.ccyabo.com)
+## vod雅博丨最新地址 [https://www.yabovod.com](https://www.yabovod.com)
