@@ -2,4 +2,4 @@
 
 ## Hi 雅博丨最新地址 [https://www.hiyabo.com](https://www.hiyabo.com)
 ## cc 雅博丨最新地址 [https://www.ccyabo.com](https://www.ccyabo.com)
-## vod雅博丨最新地址 [https://www.yabovod.com](https://www.yabovod.com)
+## 雅博vod丨最新地址 [https://www.yabovod.com](https://www.yabovod.com)
